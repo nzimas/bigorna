@@ -222,8 +222,9 @@ def fragments():
         f'\n<script type="module" src="js/backup.js?v={hashlib.sha256((DOCS / "js" / "backup.js").read_bytes()).hexdigest()[:10]}"></script>'))
     (DOCS / "projects.html").write_text(page(
         "Other projects by Nuno Zimas", "Other projects", (src / "projects.html").read_text(),
-        "Firmware and instruments by Nuno Zimas for the M-VAVE FM-1, the Elektron Model:Cycles and Digitone II, the "
-        "Ableton Move, the Akai MPC One and macOS."))
+        "Firmware and instruments by Nuno Zimas for the M-VAVE FM-1, SMK-37 Pro and SMC-PAD Pocket, the Sonicake "
+        "Pocket Master, the Novation Circuit Rhythm, the Elektron Model:Cycles and Digitone II, the TrimUI Brick, the "
+        "Ableton Move and macOS."))
     (DOCS / "apps.html").write_text(page(
         "Apps by Nuno Zimas", "Apps", (src / "apps.html").read_text(),
         "Music apps by Nuno Zimas for phones and tablets: Vascular, a touch instrument for iOS and Android."))
